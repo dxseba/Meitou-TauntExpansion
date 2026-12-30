@@ -12,6 +12,7 @@ public sealed class TauntExpansionMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var settings = new TauntSettings();
         context.AddSettings(settings);
         var log = new TauntLog(settings, context.Log);

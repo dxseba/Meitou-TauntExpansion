@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Off leaves the vanilla Taunt bonus."
+msgstr "Офф покидает ванильный бонус Таунт."
+
+msgid "Taunt multiplier"
+msgstr "Множитель провокации"
+
+msgid "Effective Taunt bonus = +2 x this (1 = vanilla +2, 5 = +10)."
+msgstr "Эффективный бонус Таунт = +2 х это (1 = ваниль +2, 5 = +10)."
+
+msgid "Re-target multiplier"
+msgstr "Множитель смены цели"
+
+msgid "When the enemy already has a target the bonus is +2 x Taunt multiplier x this (1 = no extra)."
+msgstr "Когда у противника уже есть цель, бонус составляет +2 х Умножитель таунт х это (1 = нет лишнего)."
+
+msgid "Log target choices"
+msgstr "Лог целевых выборов"
+
+msgid "Writes each fighter's target choice to the mod log. Leave off for normal play."
+msgstr "Записывает выбор цели каждого бойца в журнал модов. Оставьте для обычной игры."
+
+msgid "Logging"
+msgstr "Журнал"
+
+msgid "Log candidates"
+msgstr "Логировать кандидатов"
+
+msgid "Lists every candidate with its Taunt and Selected flags."
+msgstr "Список каждого кандидата с его Избранными флагами."
+
+msgid "Only when a taunt is present"
+msgstr "Только тогда, когда присутствуешь"
+
+msgid "Logs only choices where a candidate taunts."
+msgstr "Логирует только те варианты, где кандидат насмехается."
+
+msgid "Only changed selections"
+msgstr "Изменился только выбор"
+
+msgid "Logs a fighter again only when it selects someone else."
+msgstr "Зарегистрируйте бойца только тогда, когда он выберет кого-то другого."
+
+msgid "Minimum interval (ms)"
+msgstr "Минимальный интервал (мс)"
+
+msgid "Least game time between two lines of one fighter (0 = no limit)."
+msgstr "Наименьшее игровое время между двумя линиями одного бойца (0 = нет предела)."
+
+msgid "Maximum candidates per line"
+msgstr "Максимальное количество кандидатов в строке"
+
+msgid "The most candidates one line lists; the rest are counted."
+msgstr "Больше всего кандидатов в одну строку перечисляет; остальные подсчитываются."
